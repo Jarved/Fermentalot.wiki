@@ -2,7 +2,10 @@
 
 On this wiki, I will try to describe the progress of my project. Not day-by-day, but some kind of progress.
 
-## About me:
+Keywords:
+[CDP Studio](https://cdpstudio.com/), [CDP Tchnologies on GitHub](https://github.com/CDPTechnologies), [OneWire Library](https://github.com/CDPTechnologies/OneWireIO) 
+
+## About me
 My name is Jarle, and I live in Bergen, Norway. I'm absolutely not a programmer or SW developer, but I've done some coding just for the fun of it, and I've used this to develop two controllers for my home beer brewing purposes. In both cases I've used an Arduino Mega 2560 board wiht some additions to control temperatures and do some logging of both the brew process, but also the fermenting. So, I might not be a complete newbie, but I do rely a lot of my experiments on blogs, tips and tricks from other users :-)
 
 ## My project - Background
@@ -22,3 +25,11 @@ So, why change it? Well, dont have a good answer to that. Maybe because I could?
 
 ![CDP Studio - GUI](https://github.com/Jarved/Fermentalot/blob/main/images/20201103_cdpstudio_gui.PNG)
 
+## Used HW and SW
+The following items are in use
+* 1 x Raspberry Pi 3B+ 
+* 3 x DS18B20 Temperature probes (Ambient, Fermentor 1 and Fermentor 2)
+* 1 x Relay Board (4 relays)
+
+
+This [OneWire Library](https://github.com/CDPTechnologies/OneWireIO) from is imported and used from the [CDP Technologies pages on GitHub](https://github.com/CDPTechnologies). 
