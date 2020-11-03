@@ -1,0 +1,21 @@
+# Welcome to the Fermentalot wiki!
+
+On this wiki, I will try to describe the progress of my project. Not day-by-day, but some kind of progress.
+
+## About me:
+My name is Jarle, and I live in Bergen, Norway. I'm absolutely not a programmer or SW developer, but I've done some coding just for the fun of it, and I've used this to develop two controllers for my home beer brewing purposes. In both cases I've used an Arduino Mega 2560 board wiht some additions to control temperatures and do some logging of both the brew process, but also the fermenting. So, I might not be a complete newbie, but I do rely a lot of my experiments on blogs, tips and tricks from other users :-)
+
+## My project - Background
+When I started with my homebrewing hobby, I had this idea that it would be nice to be able to log the temperatures during fermenting. That was the basic idea. That quickly raised the question of 'why logging if you are not able to control it as well?', and from there the whole thing kind of escalated.
+
+Using an Arduino Mega board, I connected some DS18B20 temperature probes, a relay board and a ethernet shield with a SD card slot. Then I re-wired the powercables in my GrainFather brewing machine to control the brewing process as well as the fermenting. This was all connected to an app on my phone by use of [Blynk](https://blynk.io/), enabling me to control and monitor the whole process from more or less antwhere in the world. That is not important at all during the brewing, but the fermenting is important to monitor and control as it will last a while, 10-14 days or more. 
+
+From one application controlling both the brewing and the fermenting, I have now two applications. One for the brewing, and one for the fermenting of two brews simultaneously. Both are using pretty much the same HW setup. Over time I have been changing and experimenting a lot, and just now, only the fermenting controller are using [Blynk](https://blynk.io/) to control and monior the process. This works perfectly and have done som for a long time.
+
+
+
+## My project - Now
+So, why change it? Well, dont have a good answer to that. Maybe because I could? I was trying to find a solution to create a dashboard and maybe change from Arduino to Raspberry Pi as the Raspberry have some features embedded (WiFi, HDMI, BLE etc). So, after some testing and searching, I stumbled over [CDP Studio](https://cdpstudio.com/). Have not heard of it before, and during the last 14 days or so, I've tested it for my purposes. And WOW - I'm impressed with that tool. From absolutely NO idea of how to do this in this development tool, to now having a working prototype - without a single line of coding (by me), is quite exiting!
+
+
+
