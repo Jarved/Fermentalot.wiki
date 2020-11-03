@@ -10,7 +10,7 @@ When I started with my homebrewing hobby, I had this idea that it would be nice 
 
 Using an Arduino Mega board, I connected some DS18B20 temperature probes, a relay board and a ethernet shield with a SD card slot. Then I re-wired the powercables in my GrainFather brewing machine to control the brewing process as well as the fermenting. This was all connected to an app on my phone by use of [Blynk](https://blynk.io/), enabling me to control and monitor the whole process from more or less antwhere in the world. That is not important at all during the brewing, but the fermenting is important to monitor and control as it will last a while, 10-14 days or more. 
 
-From one application controlling both the brewing and the fermenting, I have now two applications. One for the brewing, and one for the fermenting of two brews simultaneously. Both are using pretty much the same HW setup. Over time I have been changing and experimenting a lot, and just now, only the fermenting controller are using [Blynk](https://blynk.io/) to control and monior the process. This works perfectly and have done som for a long time.
+From one application controlling both the brewing and the fermenting, I changed to two applications. One for the brewing, and one for the fermenting of two brews simultaneously. Both are using pretty much the same HW setup. Over time I have been changing and experimenting a lot, and just now, only the fermenting controller are using [Blynk](https://blynk.io/) to control and monior the process. This works perfectly and have done som for a long time.
 
 
 
