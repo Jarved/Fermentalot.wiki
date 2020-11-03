@@ -12,10 +12,13 @@ Using an Arduino Mega board, I connected some DS18B20 temperature probes, a rela
 
 From one application controlling both the brewing and the fermenting, I changed to two applications. One for the brewing, and one for the fermenting of two brews simultaneously. Both are using pretty much the same HW setup. Over time I have been changing and experimenting a lot, and just now, only the fermenting controller are using [Blynk](https://blynk.io/) to control and monior the process. This works perfectly and have done som for a long time.
 
+![Blynk layout](https://github.com/Jarved/Fermentalot/blob/main/images/20201103_blynk_fermentalot_example.png)
 
 
 ## My project - Now
 So, why change it? Well, dont have a good answer to that. Maybe because I could? I was trying to find a solution to create a dashboard and maybe change from Arduino to Raspberry Pi as the Raspberry have some features embedded (WiFi, HDMI, BLE etc). So, after some testing and searching, I stumbled over [CDP Studio](https://cdpstudio.com/). Have not heard of it before, and during the last 14 days or so, I've tested it for my purposes. And WOW - I'm impressed with that tool. From absolutely NO idea of how to do this in this development tool, to now having a working prototype - without a single line of coding (by me), is quite exiting!
 
+![CDP Studio](https://github.com/Jarved/Fermentalot/blob/main/images/20201103_cdpstudio_blockdiagram.png)
 
+![CDP Studio - GUI](https://github.com/Jarved/Fermentalot/blob/main/images/20201103_cdpstudio_gui.png)
 
