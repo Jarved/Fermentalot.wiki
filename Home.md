@@ -20,5 +20,5 @@ So, why change it? Well, dont have a good answer to that. Maybe because I could?
 
 ![CDP Studio](https://github.com/Jarved/Fermentalot/blob/main/images/20201103_cdpstudio_blockdiagram.png)
 
-![CDP Studio - GUI](https://github.com/Jarved/Fermentalot/blob/main/images/20201103_cdpstudio_gui.png)
+![CDP Studio - GUI](https://github.com/Jarved/Fermentalot/blob/main/images/20201103_cdpstudio_gui.PNG)
 
